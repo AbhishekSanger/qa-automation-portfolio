@@ -1,6 +1,6 @@
 # Playwright MCP Agentic Testing Suite
 
-Dummy MCP-oriented browser automation project demonstrating live DOM inspection and AI-assisted exploratory test planning.
+MCP-oriented browser automation project demonstrating live DOM inspection and AI-assisted exploratory test planning.
 
 ## Features
 
