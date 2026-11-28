@@ -1,6 +1,6 @@
 # Performance & Load Testing Suite
 
-A dummy k6-style performance project covering load, stress, endurance, bottleneck reporting, and evidence thresholds.
+A k6-style performance project covering load, stress, endurance, bottleneck reporting, and evidence thresholds.
 
 ## Run
 
