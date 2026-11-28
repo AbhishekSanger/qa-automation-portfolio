@@ -1,0 +1,7 @@
+{
+  "name": "api-microservices-automation-harness",
+  "private": true,
+  "scripts": {
+    "test": "node src/apiHarness.js"
+  }
+}

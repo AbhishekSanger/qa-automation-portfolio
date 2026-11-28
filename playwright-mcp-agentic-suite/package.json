@@ -1,0 +1,8 @@
+{
+  "name": "playwright-mcp-agentic-suite",
+  "private": true,
+  "scripts": {
+    "test": "node src/agent.js"
+  },
+  "dependencies": {}
+}
